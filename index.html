@@ -8,33 +8,35 @@
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<nav class="sidenav">
-  <div class="brand">YJ</div>
-  <ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#work">Work</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
+<nav class="sidenav" aria-label="Main navigation">
+  <a class="brand" href="#top" aria-label="Back to top">YJ</a>
+  <ul class="nav-links">
+    <li><a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i><span>About</span></a></li>
+    <li><a href="#work"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Work</span></a></li>
+    <li><a href="#projects"><i class="fa-solid fa-folder-open" aria-hidden="true"></i><span>Projects</span></a></li>
+    <li><a href="#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span>Contact</span></a></li>
   </ul>
   <div class="social">
-    <a href="https://www.linkedin.com/in/yasinjones" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="mailto:foets.tech@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/yasinjones" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
+    <a href="https://github.com/fcuk0eX" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+    <a href="mailto:foets.tech@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span></a>
   </div>
 </nav>
 
 <main>
 
   <section class="hero" id="top">
-    <p class="eyebrow">// hello world</p>
+    <p class="eyebrow"><span class="prompt">$</span> hello world</p>
     <h1>Yasin Jones</h1>
     <h2 class="typed-line"><span id="typed"></span><span class="cursor">_</span></h2>
     <p class="hero-sub">I build software end-to-end with AI-assisted tooling, from prototype to production. I picked up the habit of fixing things properly long before I ever wrote a line of code.</p>
-    <a class="cta" href="#contact">Get in touch</a>
+    <a class="cta" href="#contact"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> Get in touch</a>
   </section>
 
   <section class="about" id="about">
@@ -45,13 +47,11 @@
         <p>My focus is practical software: automation, tooling, and systems that remove manual work and hold up under real use. I design for the person who has to use the thing, not just for the code underneath it. A decade in telecom support taught me that "turn it off and on again" is underrated life advice; a season on construction sites taught me "measure twice, cut once" is the same rule wearing a different hard hat. Both still apply to every deploy I ship.</p>
         <p>I also founded FlowsGrow Automation and FOETS.TECH, building automated workflow systems and technical infrastructure for businesses.</p>
       </div>
-      <div class="about-facts">
-        <ul>
-          <li><span>Focus</span>Software engineering &amp; automation</li>
-          <li><span>Based</span>Cape Town, South Africa</li>
-          <li><span>Builds with</span>AI-assisted tooling, end to end</li>
-        </ul>
-      </div>
+      <ul class="about-facts">
+        <li><i class="fa-solid fa-bullseye" aria-hidden="true"></i><div><span>Focus</span>Software engineering and automation</div></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><span>Based</span>Cape Town, South Africa</div></li>
+        <li><i class="fa-solid fa-robot" aria-hidden="true"></i><div><span>Builds with</span>AI-assisted tooling, end to end</div></li>
+      </ul>
     </div>
   </section>
 
@@ -93,27 +93,30 @@
     <h3><span class="tag">03.</span> Projects</h3>
     <div class="project-grid">
       <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-terminal" aria-hidden="true"></i></div>
         <h4>prompt-grading</h4>
         <p>A Python grader for any prompt's output. Runs gates, weighted checks, human review sheets and calibration against labelled examples. Standard library only, MIT licence.</p>
         <div class="project-links">
-          <a href="https://github.com/fcuk0eX/prompt-grading">Source</a>
-          <a href="https://github.com/fcuk0eX/prompt-grading/blob/main/docs/BUILD-LOG.md">Build log</a>
+          <a href="https://github.com/fcuk0eX/prompt-grading"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+          <a href="https://github.com/fcuk0eX/prompt-grading/blob/main/docs/BUILD-LOG.md"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Build log</a>
         </div>
       </article>
       <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></div>
         <h4>local-llm-rag-lab</h4>
         <p>Retrieval-augmented generation that runs on your own machine. Chunks a folder of text files, embeds them with a local Ollama model, stores them in Chroma, and re-indexes only what changed. 18 tests and a CI workflow.</p>
         <div class="project-links">
-          <a href="https://github.com/fcuk0eX/local-llm-rag-lab">Source</a>
-          <a href="https://github.com/fcuk0eX/local-llm-rag-lab/blob/main/docs/BUILD-LOG.md">Build log</a>
+          <a href="https://github.com/fcuk0eX/local-llm-rag-lab"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+          <a href="https://github.com/fcuk0eX/local-llm-rag-lab/blob/main/docs/BUILD-LOG.md"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Build log</a>
         </div>
       </article>
       <article class="project-card">
+        <div class="project-icon"><i class="fa-solid fa-wifi" aria-hidden="true"></i></div>
         <h4>88x2bu driver for kernel 7.2</h4>
         <p>Build fixes for a Realtek RTL8822BU Wi-Fi driver on Linux 7.2. Tested on Kali Linux: joins a 5 GHz network, passes traffic, and runs monitor mode and packet injection.</p>
         <div class="project-links">
-          <a href="https://github.com/fcuk0eX/88x2bu-20210702">Source</a>
-          <a href="https://github.com/fcuk0eX/88x2bu-20210702/blob/main/README.md">README</a>
+          <a href="https://github.com/fcuk0eX/88x2bu-20210702"><i class="fa-brands fa-github" aria-hidden="true"></i> Source</a>
+          <a href="https://github.com/fcuk0eX/88x2bu-20210702/blob/main/README.md"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> README</a>
         </div>
       </article>
     </div>
@@ -133,14 +136,14 @@
       <label for="message">Message</label>
       <textarea id="message" name="message" rows="5" required></textarea>
 
-      <button type="submit" class="cta">Send message</button>
+      <button type="submit" class="cta"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message</button>
     </form>
 
-    <p class="contact-alt">Prefer email directly? <a href="mailto:foets.tech@gmail.com">foets.tech@gmail.com</a></p>
+    <p class="contact-alt"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Prefer email directly? <a href="mailto:foets.tech@gmail.com">foets.tech@gmail.com</a></p>
   </section>
 
   <footer>
-    <p>Built by Yasin Jones.</p>
+    <p><span class="prompt">$</span> echo "Built by Yasin Jones" <span class="cursor">_</span></p>
   </footer>
 
 </main>
